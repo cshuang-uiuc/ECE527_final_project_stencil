@@ -1,0 +1,296 @@
+Time resolution is 1 ps
+
+==================================================
+ FRAME 1 START: Active PEs = 1 (Mask = 00000001)
+==================================================
+-> Calculating Golden Model for 1 iterations...
+Vec | Expected (Hex) | Got (Hex)      | Status
+----|----------------|----------------|-------
+  0 | 07060504       | 07060504       | OK
+  1 | 0b0a0908       | 0b0a0908       | OK
+  2 | 0f0e0d0c       | 0f0e0d0c       | OK
+  3 | 12121110       | 12121110       | OK
+  4 | 13121110       | 13121110       | OK
+  5 | 17161514       | 17161514       | OK
+  6 | 1b1a1918       | 1b1a1918       | OK
+  7 | 1e1e1d1c       | 1e1e1d1c       | OK
+  8 | 23222120       | 23222120       | OK
+  9 | 27262524       | 27262524       | OK
+ 10 | 2b2a2928       | 2b2a2928       | OK
+ 11 | 2e2e2d2c       | 2e2e2d2c       | OK
+ 12 | 33323130       | 33323130       | OK
+ 13 | 37363534       | 37363534       | OK
+ 14 | 3b3a3938       | 3b3a3938       | OK
+ 15 | 3e3e3d3c       | 3e3e3d3c       | OK
+ 16 | 43424140       | 43424140       | OK
+ 17 | 47464544       | 47464544       | OK
+ 18 | 4b4a4948       | 4b4a4948       | OK
+ 19 | 4e4e4d4c       | 4e4e4d4c       | OK
+ 20 | 53525150       | 53525150       | OK
+ 21 | 57565554       | 57565554       | OK
+ 22 | 5b5a5958       | 5b5a5958       | OK
+ 23 | 5e5e5d5c       | 5e5e5d5c       | OK
+ 24 | 63626160       | 63626160       | OK
+ 25 | 67666564       | 67666564       | OK
+ 26 | 6b6a6968       | 6b6a6968       | OK
+ 27 | 6e6e6d6c       | 6e6e6d6c       | OK
+ 28 | 73727170       | 73727170       | OK
+ 29 | 77767574       | 77767574       | OK
+ 30 | 7b7a7978       | 7b7a7978       | OK
+ 31 | 7e7e7d7c       | 7e7e7d7c       | OK
+ 32 | 83828180       | 83828180       | OK
+ 33 | 87868584       | 87868584       | OK
+ 34 | 8b8a8988       | 8b8a8988       | OK
+ 35 | 8e8e8d8c       | 8e8e8d8c       | OK
+ 36 | 93929190       | 93929190       | OK
+ 37 | 97969594       | 97969594       | OK
+ 38 | 9b9a9998       | 9b9a9998       | OK
+ 39 | 9e9e9d9c       | 9e9e9d9c       | OK
+ 40 | a3a2a1a0       | a3a2a1a0       | OK
+ 41 | a7a6a5a4       | a7a6a5a4       | OK
+ 42 | abaaa9a8       | abaaa9a8       | OK
+ 43 | aeaeadac       | aeaeadac       | OK
+ 44 | b3b2b1b0       | b3b2b1b0       | OK
+ 45 | b7b6b5b4       | b7b6b5b4       | OK
+ 46 | bbbab9b8       | bbbab9b8       | OK
+ 47 | bebebdbc       | bebebdbc       | OK
+ 48 | c3c2c1c0       | c3c2c1c0       | OK
+ 49 | c7c6c5c4       | c7c6c5c4       | OK
+ 50 | cbcac9c8       | cbcac9c8       | OK
+ 51 | cececdcc       | cececdcc       | OK
+ 52 | d3d2d1d0       | d3d2d1d0       | OK
+ 53 | d7d6d5d4       | d7d6d5d4       | OK
+ 54 | dbdad9d8       | dbdad9d8       | OK
+ 55 | dededddc       | dededddc       | OK
+ 56 | e3e2e1e0       | e3e2e1e0       | OK
+ 57 | e7e6e5e4       | e7e6e5e4       | OK
+ 58 | ebeae9e8       | ebeae9e8       | OK
+ 59 | eeeeedec       | eeeeedec       | OK
+ 60 | efeeedec       | efeeedec       | OK
+ 61 | f3f2f1f0       | f3f2f1f0       | OK
+ 62 | f7f6f5f4       | f7f6f5f4       | OK
+ 63 | fafaf9f8       | fafaf9f8       | OK
+
+Frame 1 PASS! Hardware matched 1 iterations.
+
+==================================================
+ FRAME 2 START: Active PEs = 3 (Mask = 00000111)
+==================================================
+-> Calculating Golden Model for 3 iterations...
+Vec | Expected (Hex) | Got (Hex)      | Status
+----|----------------|----------------|-------
+  0 | 0c0b0a09       | 0c0b0a09       | OK
+  1 | 100f0e0d       | 100f0e0d       | OK
+  2 | 14131211       | 14131211       | OK
+  3 | 17161615       | 17161615       | OK
+  4 | 15141312       | 15141312       | OK
+  5 | 19181716       | 19181716       | OK
+  6 | 1d1c1b1a       | 1d1c1b1a       | OK
+  7 | 201f1f1e       | 201f1f1e       | OK
+  8 | 23222120       | 23222120       | OK
+  9 | 27262524       | 27262524       | OK
+ 10 | 2b2a2928       | 2b2a2928       | OK
+ 11 | 2e2d2d2c       | 2e2d2d2c       | OK
+ 12 | 33323130       | 33323130       | OK
+ 13 | 37363534       | 37363534       | OK
+ 14 | 3b3a3938       | 3b3a3938       | OK
+ 15 | 3d3d3c3c       | 3d3d3c3c       | OK
+ 16 | 43424140       | 43424140       | OK
+ 17 | 47464544       | 47464544       | OK
+ 18 | 4b4a4948       | 4b4a4948       | OK
+ 19 | 4d4d4c4c       | 4d4d4c4c       | OK
+ 20 | 53525150       | 53525150       | OK
+ 21 | 57565554       | 57565554       | OK
+ 22 | 5b5a5958       | 5b5a5958       | OK
+ 23 | 5d5d5c5c       | 5d5d5c5c       | OK
+ 24 | 63626160       | 63626160       | OK
+ 25 | 67666564       | 67666564       | OK
+ 26 | 6b6a6968       | 6b6a6968       | OK
+ 27 | 6d6d6c6c       | 6d6d6c6c       | OK
+ 28 | 73727170       | 73727170       | OK
+ 29 | 77767574       | 77767574       | OK
+ 30 | 7b7a7978       | 7b7a7978       | OK
+ 31 | 7d7d7c7c       | 7d7d7c7c       | OK
+ 32 | 83828180       | 83828180       | OK
+ 33 | 87868584       | 87868584       | OK
+ 34 | 8b8a8988       | 8b8a8988       | OK
+ 35 | 8d8d8c8c       | 8d8d8c8c       | OK
+ 36 | 93929190       | 93929190       | OK
+ 37 | 97969594       | 97969594       | OK
+ 38 | 9b9a9998       | 9b9a9998       | OK
+ 39 | 9d9d9c9c       | 9d9d9c9c       | OK
+ 40 | a3a2a1a0       | a3a2a1a0       | OK
+ 41 | a7a6a5a4       | a7a6a5a4       | OK
+ 42 | abaaa9a8       | abaaa9a8       | OK
+ 43 | adadacac       | adadacac       | OK
+ 44 | b3b2b1b0       | b3b2b1b0       | OK
+ 45 | b7b6b5b4       | b7b6b5b4       | OK
+ 46 | bbbab9b8       | bbbab9b8       | OK
+ 47 | bdbdbcbc       | bdbdbcbc       | OK
+ 48 | c3c2c1c0       | c3c2c1c0       | OK
+ 49 | c7c6c5c4       | c7c6c5c4       | OK
+ 50 | cbcac9c8       | cbcac9c8       | OK
+ 51 | cdcdcccc       | cdcdcccc       | OK
+ 52 | d2d1d0d0       | d2d1d0d0       | OK
+ 53 | d6d5d4d3       | d6d5d4d3       | OK
+ 54 | dad9d8d7       | dad9d8d7       | OK
+ 55 | dddddcdb       | dddddcdb       | OK
+ 56 | e0dfdede       | e0dfdede       | OK
+ 57 | e4e3e2e1       | e4e3e2e1       | OK
+ 58 | e8e7e6e5       | e8e7e6e5       | OK
+ 59 | ebebeae9       | ebebeae9       | OK
+ 60 | e9e8e7e6       | e9e8e7e6       | OK
+ 61 | edecebea       | edecebea       | OK
+ 62 | f1f0efee       | f1f0efee       | OK
+ 63 | f4f3f3f2       | f4f3f3f2       | OK
+
+Frame 2 PASS! Hardware matched 3 iterations.
+
+==================================================
+ FRAME 3 START: Active PEs = 8 (Mask = 11111111)
+==================================================
+-> Calculating Golden Model for 8 iterations...
+Vec | Expected (Hex) | Got (Hex)      | Status
+----|----------------|----------------|-------
+  0 | 13131211       | 13131211       | OK
+  1 | 17161514       | 17161514       | OK
+  2 | 1b1a1918       | 1b1a1918       | OK
+  3 | 1e1e1d1c       | 1e1e1d1c       | OK
+  4 | 1a191817       | 1a191817       | OK
+  5 | 1e1d1c1b       | 1e1d1c1b       | OK
+  6 | 2121201f       | 2121201f       | OK
+  7 | 24242322       | 24242322       | OK
+  8 | 25242322       | 25242322       | OK
+  9 | 29282726       | 29282726       | OK
+ 10 | 2c2b2b2a       | 2c2b2b2a       | OK
+ 11 | 2e2e2e2d       | 2e2e2e2d       | OK
+ 12 | 33323130       | 33323130       | OK
+ 13 | 37363534       | 37363534       | OK
+ 14 | 3a393838       | 3a393838       | OK
+ 15 | 3c3c3b3b       | 3c3c3b3b       | OK
+ 16 | 43424140       | 43424140       | OK
+ 17 | 47464544       | 47464544       | OK
+ 18 | 49484847       | 49484847       | OK
+ 19 | 4b4b4a49       | 4b4b4a49       | OK
+ 20 | 53525150       | 53525150       | OK
+ 21 | 57565554       | 57565554       | OK
+ 22 | 59585857       | 59585857       | OK
+ 23 | 5b5a5a59       | 5b5a5a59       | OK
+ 24 | 63626160       | 63626160       | OK
+ 25 | 67666564       | 67666564       | OK
+ 26 | 69686867       | 69686867       | OK
+ 27 | 6b6a6a69       | 6b6a6a69       | OK
+ 28 | 73727170       | 73727170       | OK
+ 29 | 77767574       | 77767574       | OK
+ 30 | 79787877       | 79787877       | OK
+ 31 | 7b7a7a79       | 7b7a7a79       | OK
+ 32 | 82818080       | 82818080       | OK
+ 33 | 86858483       | 86858483       | OK
+ 34 | 89888887       | 89888887       | OK
+ 35 | 8b8a8a89       | 8b8a8a89       | OK
+ 36 | 9291908f       | 9291908f       | OK
+ 37 | 96959493       | 96959493       | OK
+ 38 | 99989897       | 99989897       | OK
+ 39 | 9b9a9a99       | 9b9a9a99       | OK
+ 40 | a1a09f9f       | a1a09f9f       | OK
+ 41 | a5a4a3a2       | a5a4a3a2       | OK
+ 42 | a9a8a7a6       | a9a8a7a6       | OK
+ 43 | abaaaaa9       | abaaaaa9       | OK
+ 44 | b1b0afae       | b1b0afae       | OK
+ 45 | b5b4b3b2       | b5b4b3b2       | OK
+ 46 | b8b8b7b6       | b8b8b7b6       | OK
+ 47 | bbbabab9       | bbbabab9       | OK
+ 48 | c0bfbebe       | c0bfbebe       | OK
+ 49 | c3c2c1c0       | c3c2c1c0       | OK
+ 50 | c7c6c5c4       | c7c6c5c4       | OK
+ 51 | cacac9c8       | cacac9c8       | OK
+ 52 | cdcdcccb       | cdcdcccb       | OK
+ 53 | d1d0cfce       | d1d0cfce       | OK
+ 54 | d5d4d3d2       | d5d4d3d2       | OK
+ 55 | d8d7d7d6       | d8d7d7d6       | OK
+ 56 | d8d7d7d6       | d8d7d7d6       | OK
+ 57 | dcdbdad9       | dcdbdad9       | OK
+ 58 | e0dfdedd       | e0dfdedd       | OK
+ 59 | e2e2e1e1       | e2e2e1e1       | OK
+ 60 | dedddcdc       | dedddcdc       | OK
+ 61 | e2e1e0df       | e2e1e0df       | OK
+ 62 | e6e5e4e3       | e6e5e4e3       | OK
+ 63 | e8e8e7e7       | e8e8e7e7       | OK
+
+Frame 3 PASS! Hardware matched 8 iterations.
+
+==================================================
+ FRAME 4 START: Active PEs = 0 (Mask = 00000000)
+==================================================
+-> Calculating Golden Model for 0 iterations...
+Vec | Expected (Hex) | Got (Hex)      | Status
+----|----------------|----------------|-------
+  0 | 03020100       | 03020100       | OK
+  1 | 07060504       | 07060504       | OK
+  2 | 0b0a0908       | 0b0a0908       | OK
+  3 | 0f0e0d0c       | 0f0e0d0c       | OK
+  4 | 13121110       | 13121110       | OK
+  5 | 17161514       | 17161514       | OK
+  6 | 1b1a1918       | 1b1a1918       | OK
+  7 | 1f1e1d1c       | 1f1e1d1c       | OK
+  8 | 23222120       | 23222120       | OK
+  9 | 27262524       | 27262524       | OK
+ 10 | 2b2a2928       | 2b2a2928       | OK
+ 11 | 2f2e2d2c       | 2f2e2d2c       | OK
+ 12 | 33323130       | 33323130       | OK
+ 13 | 37363534       | 37363534       | OK
+ 14 | 3b3a3938       | 3b3a3938       | OK
+ 15 | 3f3e3d3c       | 3f3e3d3c       | OK
+ 16 | 43424140       | 43424140       | OK
+ 17 | 47464544       | 47464544       | OK
+ 18 | 4b4a4948       | 4b4a4948       | OK
+ 19 | 4f4e4d4c       | 4f4e4d4c       | OK
+ 20 | 53525150       | 53525150       | OK
+ 21 | 57565554       | 57565554       | OK
+ 22 | 5b5a5958       | 5b5a5958       | OK
+ 23 | 5f5e5d5c       | 5f5e5d5c       | OK
+ 24 | 63626160       | 63626160       | OK
+ 25 | 67666564       | 67666564       | OK
+ 26 | 6b6a6968       | 6b6a6968       | OK
+ 27 | 6f6e6d6c       | 6f6e6d6c       | OK
+ 28 | 73727170       | 73727170       | OK
+ 29 | 77767574       | 77767574       | OK
+ 30 | 7b7a7978       | 7b7a7978       | OK
+ 31 | 7f7e7d7c       | 7f7e7d7c       | OK
+ 32 | 83828180       | 83828180       | OK
+ 33 | 87868584       | 87868584       | OK
+ 34 | 8b8a8988       | 8b8a8988       | OK
+ 35 | 8f8e8d8c       | 8f8e8d8c       | OK
+ 36 | 93929190       | 93929190       | OK
+ 37 | 97969594       | 97969594       | OK
+ 38 | 9b9a9998       | 9b9a9998       | OK
+ 39 | 9f9e9d9c       | 9f9e9d9c       | OK
+ 40 | a3a2a1a0       | a3a2a1a0       | OK
+ 41 | a7a6a5a4       | a7a6a5a4       | OK
+ 42 | abaaa9a8       | abaaa9a8       | OK
+ 43 | afaeadac       | afaeadac       | OK
+ 44 | b3b2b1b0       | b3b2b1b0       | OK
+ 45 | b7b6b5b4       | b7b6b5b4       | OK
+ 46 | bbbab9b8       | bbbab9b8       | OK
+ 47 | bfbebdbc       | bfbebdbc       | OK
+ 48 | c3c2c1c0       | c3c2c1c0       | OK
+ 49 | c7c6c5c4       | c7c6c5c4       | OK
+ 50 | cbcac9c8       | cbcac9c8       | OK
+ 51 | cfcecdcc       | cfcecdcc       | OK
+ 52 | d3d2d1d0       | d3d2d1d0       | OK
+ 53 | d7d6d5d4       | d7d6d5d4       | OK
+ 54 | dbdad9d8       | dbdad9d8       | OK
+ 55 | dfdedddc       | dfdedddc       | OK
+ 56 | e3e2e1e0       | e3e2e1e0       | OK
+ 57 | e7e6e5e4       | e7e6e5e4       | OK
+ 58 | ebeae9e8       | ebeae9e8       | OK
+ 59 | efeeedec       | efeeedec       | OK
+ 60 | f3f2f1f0       | f3f2f1f0       | OK
+ 61 | f7f6f5f4       | f7f6f5f4       | OK
+ 62 | fbfaf9f8       | fbfaf9f8       | OK
+ 63 | fffefdfc       | fffefdfc       | OK
+
+Frame 4 PASS! Hardware matched 0 iterations.
+
+All Dynamic Tests Completed.
+$finish called at time : 4685 ns : File "C:/FPGA_Vivado/2d_stencil_dynamic/2d_stencil_dynamic.srcs/sim_1/new/tb_stencil_dynamic.v" Line 162
